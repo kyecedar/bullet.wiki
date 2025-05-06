@@ -13,3 +13,7 @@ Size of the undo buffer that is stored within the document file itself. Is recal
 #### COUNT_STROKES
 `bool` `true`  
 After each canvas action, increment a stroke counter that's saved with the document. The counter only goes up, undos don't affect it.
+
+#### TAB_TO_RECENT
+`bool` `false`
+When using the "Next Tab" and "Previous Tab" shortcuts, they will go in order of last accessed.
